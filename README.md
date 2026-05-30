@@ -60,7 +60,7 @@ A production-ready FastAPI application for building AI agent services with LangG
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/maruf/maruf-langgraph-agent.git
+git clone https://github.com/MarufRaza/maruf-langgraph-agent.git
 cd maruf-langgraph-agent
 ```
 
@@ -375,7 +375,7 @@ For detailed API documentation, visit `/docs` (Swagger UI) or `/redoc` (ReDoc) w
 ## 📚 Project Structure
 
 ```
-whatsapp-food-order/
+maruf-langgraph-agent/
 ├── app/
 │   ├── api/
 │   │   └── v1/
@@ -446,4 +446,4 @@ Contributions are welcome! Please ensure:
 
 ## 📞 Support
 
-For issues, questions, or contributions, please open an issue on [github.com/maruf/maruf-langgraph-agent](https://github.com/maruf/maruf-langgraph-agent/issues)
+For issues, questions, or contributions, please open an issue on [github.com/MarufRaza/maruf-langgraph-agent](https://github.com/MarufRaza/maruf-langgraph-agent/issues)
