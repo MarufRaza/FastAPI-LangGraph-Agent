@@ -1,7 +1,3 @@
-# Maruf LangGraph Agent
-
-A production-ready FastAPI application for building AI agent services with LangGraph integration. Based on the [FastAPI LangGraph Agent Template](https://github.com/wassim249/fastapi-langgraph-agent-production-ready-template) by Wassim EL BAKKOURI (MIT License).
-
 ## 🌟 Features
 
 - **Production-Ready Architecture**
@@ -84,11 +80,11 @@ cp .env.example .env.[development|staging|production] # e.g. .env.development
 2. Update the database connection settings in your `.env` file:
 
 ```bash
-POSTGRES_HOST=db
+POSTGRES_HOST=
 POSTGRES_PORT=5432
-POSTGRES_DB=cool_db
-POSTGRES_USER=postgres
-POSTGRES_PASSWORD=postgres
+POSTGRES_DB=
+POSTGRES_USER=
+POSTGRES_PASSWORD=
 ```
 
 - You don't have to create the tables manually, the ORM will handle that for you.But if you faced any issues,please run the `schemas.sql` file to create the tables manually.
@@ -221,9 +217,9 @@ DEBUG=true
 # Database
 POSTGRES_HOST=localhost
 POSTGRES_PORT=5432
-POSTGRES_DB=mydb
-POSTGRES_USER=postgres
-POSTGRES_PASSWORD=postgres
+POSTGRES_DB=
+POSTGRES_USER=
+POSTGRES_PASSWORD=
 
 # LLM Configuration
 OPENAI_API_KEY=your_openai_api_key
@@ -375,7 +371,7 @@ For detailed API documentation, visit `/docs` (Swagger UI) or `/redoc` (ReDoc) w
 ## 📚 Project Structure
 
 ```
-maruf-langgraph-agent/
+Fastapi-langgraph-agent-production/
 ├── app/
 │   ├── api/
 │   │   └── v1/
@@ -444,6 +440,3 @@ Contributions are welcome! Please ensure:
 4. Documentation is updated
 5. Commit messages follow conventional commits format
 
-## 📞 Support
-
-For issues, questions, or contributions, please open an issue on [github.com/MarufRaza/maruf-langgraph-agent](https://github.com/MarufRaza/maruf-langgraph-agent/issues)
