@@ -211,7 +211,7 @@ Key configuration variables include:
 ```bash
 # Application
 APP_ENV=development
-PROJECT_NAME="Maruf LangGraph Agent"
+PROJECT_NAME="FastAPI LangGraph Agent"
 DEBUG=true
 
 # Database
