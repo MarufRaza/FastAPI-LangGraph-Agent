@@ -29,8 +29,6 @@ jobs:
 
       - name: Build Image
         run: |
-          echo "USER=${{ secrets.DOCKER_USERNAME }}"
-          echo "REPO=${{ env.REPO_NAME }}"
           make docker-build-env ENV=production
           docker tag maruf-langgraph-agent:production ${{ secrets.DOCKER_USERNAME }}/${{ env.REPO_NAME }}:production
       - name: Log in to Docker Hub
